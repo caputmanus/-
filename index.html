@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function trim_RA_Str(array) {
+            for (let i = 0; i < array.length; i++) {
+                array[i] = array[i].trim()
+            }
+            return array
+        }
+        function calcHypotenusa(a, b) {
+            return Math.sqrt(a*a+b*b)
+        }
+
+        function z1() {
+            console.log("Задание 1")
+            
+            const s1 = "Hello, "
+            const s2 = "world!"
+            console.log(s1+s2)
+        }
+
+        function z2() {
+            console.log("Зaдание 2")
+
+            const katety = trim_RA_Str(prompt("Введите катеты прямоугольного треугольника через запятую.").split(','))
+            console.log(
+                calcHypotenusa(...katety)
+            )
+        }
+
+        z1(); z2()
+    </script>
+</body>
+</html>
